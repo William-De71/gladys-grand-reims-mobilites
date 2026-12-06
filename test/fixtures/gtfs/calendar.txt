@@ -1,0 +1,3 @@
+service_id,monday,tuesday,wednesday,thursday,friday,saturday,sunday,start_date,end_date
+11950:19-51-31,1,1,1,1,1,0,0,20261207,20261211
+11950:30-51-64,0,0,0,0,0,0,1,20261206,20261227

@@ -1,0 +1,19 @@
+Gladys Grand Reims Mobilités integration
+Copyright 2026 William Deren
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The timetable (GTFS) and the real-time trip updates (GTFS-RT) come from the
+open data of Grand Reims Mobilités, the public transport network of Reims (formerly Citura;
+Communauté urbaine du Grand Reims, network run by Transdev Reims),
+published by Fluo Grand Est on
+https://transport.data.gouv.fr/datasets/offre-de-transport-du-reseau-grand-reims-mobilites-communaute-urbaine-du-grand-reims
+(files served by api.grandest2.cityway.fr and proxy.transport.data.gouv.fr)
+under the Licence Ouverte / Open Licence 2.0 (Etalab):
+https://www.etalab.gouv.fr/licence-ouverte-open-licence/. Source: Grand Reims Mobilités,
+Grand Reims, Fluo Grand Est. The widgets show the source (Grand Reims Mobilités) and the time
+of each reading. The files under test/fixtures are extracts of these data,
+kept under the same licence.
+
+This community integration is not affiliated with, endorsed or sponsored by
+Grand Reims Mobilités, Transdev, Grand Reims or the Grand Est region.

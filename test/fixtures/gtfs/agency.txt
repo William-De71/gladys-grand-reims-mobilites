@@ -1,0 +1,2 @@
+agency_id,agency_name,agency_url,agency_timezone,agency_lang,agency_phone,agency_fare_url,agency_email
+84,Transdev Reims,http://www.CITURA.fr,Europe/Paris,fr,0000000000,,
